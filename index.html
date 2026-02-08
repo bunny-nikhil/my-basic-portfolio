@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name - Student Portfolio</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; background: #f4f4f4; }
+        .container { max-width: 900px; margin: 20px auto; background: white; padding: 40px; box-shadow: 0 0 20px rgba(0,0,0,0.1); }
+        header { text-align: center; border-bottom: 3px solid #FF9900; padding-bottom: 20px; margin-bottom: 30px; }
+        h1 { color: #232F3E; font-size: 2em; margin-bottom: 10px; }
+        .subtitle { color: #666; font-size: 1.1em; }
+        .section { margin: 30px 0; }
+        h2 { color: #232F3E; border-left: 4px solid #FF9900; padding-left: 10px; margin-bottom: 15px; }
+        .intro { text-align: center; font-size: 1.05em; color: #555; line-height: 1.8; }
+        .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+        .skill-card { background: #f9f9f9; padding: 15px; border-radius: 5px; border-left: 3px solid #FF9900; }
+        .skill-card h3 { color: #232F3E; font-size: 1.1em; margin-bottom: 10px; }
+        .skill-card ul { list-style: none; padding-left: 0; }
+        .skill-card li:before { content: "✓ "; color: #FF9900; font-weight: bold; }
+        .project { background: #f9f9f9; padding: 20px; margin-bottom: 20px; border-radius: 5px; border-left: 4px solid #232F3E; }
+        .project h3 { color: #232F3E; margin-bottom: 10px; }
+        .project-detail { margin: 8px 0; }
+        .project-detail strong { color: #FF9900; }
+        .amazonq-usage { background: #FFF3E0; padding: 20px; border-radius: 5px; border: 2px solid #FF9900; }
+        .amazonq-usage ul { margin-left: 20px; }
+        .cert-list { list-style: none; }
+        .cert-list li { padding: 8px 0; padding-left: 25px; position: relative; }
+        .cert-list li:before { content: "🎓"; position: absolute; left: 0; }
+        .objective { background: #E8F4F8; padding: 20px; border-radius: 5px; font-style: italic; text-align: center; border-left: 4px solid #232F3E; }
+        .contact { text-align: center; margin-top: 30px; padding-top: 20px; border-top: 2px solid #eee; }
+        .contact a { color: #FF9900; text-decoration: none; margin: 0 15px; }
+        .soft-skills { display: flex; flex-wrap: wrap; gap: 10px; }
+        .soft-skill { background: #232F3E; color: white; padding: 8px 15px; border-radius: 20px; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Nikhil kumar</h1>
+            <p class="subtitle">B.Tech Computer Science | AWS & AI Enthusiast</p>
+        </header>
+
+        <section class="section">
+            <h2>👋 Introduction</h2>
+            <p class="intro">
+                I am a B.Tech Computer Science student at Parul university with a strong interest in cloud computing and generative AI. 
+                I am learning AWS services and exploring Amazon Q to build intelligent, cloud-based solutions. 
+                My goal is to become a skilled cloud developer working on innovative AI-powered applications.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>💻 Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>Programming</h3>
+                    <ul>
+                        <li>Python</li>
+                        <li>Java</li>
+                        <li>DSA (Arrays, Searching, Sorting)</li>
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <h3>Cloud & AI</h3>
+                    <ul>
+                        <li>AWS Basics (EC2, S3, IAM)</li>
+                        <li>Amazon Q Developer</li>
+                        <li>Prompt Engineering</li>
+                       
+                    </ul>
+                </div>
+                <div class="skill-card">
+                    <h3>Tools & Platforms</h3>
+                    <ul>
+                        <li>GitHub</li>
+                        <li>VS Code</li>
+                        <li>AWS Console</li>
+                        <li>Linux (Basic Commands)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>🚀 Projects</h2>
+            
+            <div class="project">
+                <h3>🤖 Using Amazon Q to Understand and Debug Python Code</h3>
+                <p class="project-detail"><strong>Objective:</strong> Learn how to use Amazon Q for code understanding and debugging</p>
+                <p class="project-detail"><strong>Technologies:</strong> Amazon Q Developer, Python, VS Code</p>
+                <p class="project-detail"><strong>My Role:</strong> Used Amazon Q to explain complex Python functions, debug errors, and optimize code logic</p>
+                <p class="project-detail"><strong>Outcome:</strong> Improved debugging speed by 50% and gained deeper understanding of Python best practices</p>
+            </div>
+
+            <div class="project">
+                <h3>☁️ Simple AWS Web App with Amazon Q Support</h3>
+                <p class="project-detail"><strong>Objective:</strong> Build a basic web application hosted on AWS</p>
+                <p class="project-detail"><strong>Technologies:</strong> AWS EC2, S3, Python Flask, Amazon Q</p>
+                
+                <p class="project-detail"><strong>Outcome:</strong> Successfully learned AWS fundamentals</p>
+            </div>
+
+            <div class="project">
+                <h3>📘 Learning AWS Services with Amazon Q</h3>
+                <p class="project-detail"><strong>Objective:</strong> Understand core AWS services through hands-on practice</p>
+                <p class="project-detail"><strong>Technologies:</strong> AWS EC2, S3, IAM, Amazon Q</p>
+                <p class="project-detail"><strong>My Role:</strong> Used Amazon Q to explain service concepts, generate sample configurations, and troubleshoot issues</p>
+                <p class="project-detail"><strong>Outcome:</strong> Built solid foundation in AWS cloud services</p>
+            </div>
+
+            <div class="project">
+                <h3>🔍 DSA Concepts Explained Using Amazon Q</h3>
+                <p class="project-detail"><strong>Objective:</strong> Master data structures and algorithms with AI assistance</p>
+                <p class="project-detail"><strong>Technologies:</strong> Python, Amazon Q, DSA</p>
+                <p class="project-detail"><strong>My Role:</strong> Used Amazon Q to explain searching and sorting algorithms with examples and visualizations</p>
+                <p class="project-detail"><strong>Outcome:</strong> Improved problem-solving skills and algorithm understanding</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>🤖 How I Used Amazon Q</h2>
+            <div class="amazonq-usage">
+                <p>Amazon Q has been instrumental in my learning journey. I've used it for:</p>
+                <ul>
+                    <li>Understanding and explaining complex Python code</li>
+                    <li>Debugging errors and getting instant solutions</li>
+                    <li>Learning AWS services (EC2, S3, IAM) with clear explanations</li>
+                    <li>Explaining DSA concepts with practical examples</li>
+                    <li>Generating AWS architecture ideas for projects</li>
+                    <li>Writing clean documentation and README files</li>
+                    <li>Getting guidance on cloud-based application development</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>🎓 Certifications & Learning</h2>
+            <ul class="cert-list">
+                <li>AWS Cloud Practitioner (In Progress)</li>
+                <li>AWS Skill Builder Labs</li>
+                <li>Introduction to Generative AI</li>
+                <li>College Workshops on Cloud Computing</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>🌟 Soft Skills</h2>
+            <div class="soft-skills">
+                <span class="soft-skill">Problem-Solving</span>
+                <span class="soft-skill">Willingness to Learn</span>
+                <span class="soft-skill">Teamwork</span>
+                <span class="soft-skill">Communication</span>
+                <span class="soft-skill">Time Management</span>
+                <span class="soft-skill">Curiosity</span>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>🎯 Career Objective</h2>
+            <div class="objective">
+                I am seeking an entry-level opportunity where I can apply my AWS and generative AI knowledge, 
+                especially Amazon Q, while continuously learning and contributing to innovative cloud solutions.
+            </div>
+        </section>
+
+        <div class="contact">
+            <p><strong>Connect with me:</strong></p>
+            <a href="https://github.com/bunny-nikhil" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/in/nikhil-kumar-2819a1342" target="_blank">LinkedIn</a>
+            <a href="mailto:nikhilkumarniku254@gmail.com">Email</a>
+
+        </div>
+    </div>
+</body>
+</html>
